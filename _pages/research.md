@@ -44,7 +44,7 @@ table tr, table td, table th {
     <td><b>Realizing compatible pairs of transfer systems by combinatorial N_infinity-operads</b><br>
       Joint with <a href="https://sites.google.com/view/davidchanmath">David Chan</a>, <a href="">Myungsin Cho</a>,
       <a href="https://www.davidmehrle.com/">David Mehrle</a>, <a href="https://pabloocal.github.io/">Pablo S. Ocal</a>, <a href="https://people.reed.edu/~aosorno/">Angélica Osorno</a>, and <a href="https://www.benszczesny.com/">Ben Szczesny</a><br>
-      To appear in Documenta Mathemathica, <a href="https://arxiv.org/abs/2510.26047">arXiv:2510.26047</a> <br>
+      To appear in Documenta Mathematica, <a href="https://arxiv.org/abs/2510.26047">arXiv:2510.26047</a> <br>
     </td>
   </tr>
   <tr>
